@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AutoDatabase/AutoDatabase.vcxproj" Id="24f56b26-1803-4574-a42f-8e54fc2c9dd3" />
+</Solution>
